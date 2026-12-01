@@ -1,0 +1,31 @@
+vocab 5002 | train/val/test 3903/557/1114
+[LSTM] epoch  1 | val_acc 0.8815
+[LSTM] epoch  2 | val_acc 0.8761
+[LSTM] epoch  3 | val_acc 0.9264
+[LSTM] epoch  4 | val_acc 0.9479
+[LSTM] epoch  5 | val_acc 0.9659
+[LSTM] epoch  6 | val_acc 0.9587
+[LSTM] epoch  7 | val_acc 0.9659
+[LSTM] epoch  8 | val_acc 0.9803
+[LSTM] epoch  9 | val_acc 0.9587
+[LSTM] epoch 10 | val_acc 0.9803
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/transformer.py:533: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:177.)
+  output = torch._nested_tensor_from_mask(
+[Transformer] epoch  1 | val_acc 0.9228
+[Transformer] epoch  2 | val_acc 0.9300
+[Transformer] epoch  3 | val_acc 0.9300
+[Transformer] epoch  4 | val_acc 0.9551
+[Transformer] epoch  5 | val_acc 0.9695
+[Transformer] epoch  6 | val_acc 0.9659
+[Transformer] epoch  7 | val_acc 0.9677
+[Transformer] epoch  8 | val_acc 0.9749
+[Transformer] epoch  9 | val_acc 0.9731
+[Transformer] epoch 10 | val_acc 0.9695
+
+================ LSTM vs TRANSFORMER ================
+             params  size_MB  train_time_s  infer_ms_per_msg  test_accuracy_pct  precision_spam  recall_spam  f1_spam
+model                                                                                                                
+LSTM         353538     1.41          3.79             0.030              97.94          0.9255       0.9313   0.9283
+Transformer  389762     1.56         20.32             0.107              97.76          0.9193       0.9250   0.9221
+
+Saved comparison CSV/JSON and figures. Lab 8 complete.

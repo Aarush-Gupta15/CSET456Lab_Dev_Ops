@@ -1,0 +1,27 @@
+vocab size: 5002 | train/val/test: 3903/557/1114
+epoch  1 | train_loss 0.6927 | val_acc 0.8815 | val_loss 0.6897
+epoch  2 | train_loss 0.6049 | val_acc 0.8761 | val_loss 0.3987
+epoch  3 | train_loss 0.2777 | val_acc 0.9264 | val_loss 0.2153
+epoch  4 | train_loss 0.1641 | val_acc 0.9479 | val_loss 0.1721
+epoch  5 | train_loss 0.1067 | val_acc 0.9659 | val_loss 0.1564
+epoch  6 | train_loss 0.0819 | val_acc 0.9587 | val_loss 0.1610
+epoch  7 | train_loss 0.0559 | val_acc 0.9659 | val_loss 0.1740
+epoch  8 | train_loss 0.0427 | val_acc 0.9803 | val_loss 0.1708
+epoch  9 | train_loss 0.0321 | val_acc 0.9587 | val_loss 0.1636
+epoch 10 | train_loss 0.0276 | val_acc 0.9803 | val_loss 0.1709
+
+=== LSTM TEST RESULTS (spam = positive class) ===
+Accuracy 97.94% | Precision 0.925 | Recall 0.931 | F1 0.928
+Params 353538 | training time 4.0s
+
+               precision    recall  f1-score   support
+
+         ham       0.99      0.99      0.99       954
+        spam       0.93      0.93      0.93       160
+
+    accuracy                           0.98      1114
+   macro avg       0.96      0.96      0.96      1114
+weighted avg       0.98      0.98      0.98      1114
+
+
+Saved metrics (Output/lstm_metrics.json) and figures. Lab 7 complete.

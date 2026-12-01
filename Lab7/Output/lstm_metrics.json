@@ -1,0 +1,11 @@
+{
+  "model": "LSTM",
+  "params": 353538,
+  "epochs": 10,
+  "train_time_s": 4.03,
+  "test_accuracy_pct": 97.94,
+  "precision_spam": 0.9255,
+  "recall_spam": 0.9313,
+  "f1_spam": 0.9283,
+  "test_loss": 0.124
+}

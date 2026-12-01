@@ -1,0 +1,13 @@
+1x30  | depth 1 | params 2260 | epochs->95% 3 | test_acc 96.94% | 2.07s
+2x15  | depth 2 | params 1375 | epochs->95% 5 | test_acc 96.11% | 2.28s
+3x10  | depth 3 | params  980 | epochs->95% 11 | test_acc 95.00% | 2.45s
+5x6   | depth 5 | params  628 | epochs->95% None | test_acc 89.72% | 2.88s
+
+================ FINAL COMPARISON ================
+     Depth  Params Epochs_to_95pct_val Test_Accuracy_pct Test_Loss Train_Time_s
+1x30   1.0  2260.0                 3.0             96.94    0.1091         2.07
+2x15   2.0  1375.0                 5.0             96.11    0.1861         2.28
+3x10   3.0   980.0                11.0              95.0    0.3679         2.45
+5x6      5     628                 >80             89.72    4.8401         2.88
+
+Comparison CSV + 4 figures saved to Output/. Part B complete.

@@ -1,0 +1,38 @@
+Dataset shape : (1797, 64) | classes: 10
+Architecture  : 64 -> 30 -> 10
+Trainable params: 2260
+epoch   1 | train_acc 0.863 | val_acc 0.878 | val_loss 0.618
+epoch  10 | train_acc 0.999 | val_acc 0.969 | val_loss 0.086
+epoch  20 | train_acc 1.000 | val_acc 0.976 | val_loss 0.077
+epoch  30 | train_acc 1.000 | val_acc 0.976 | val_loss 0.078
+epoch  40 | train_acc 1.000 | val_acc 0.979 | val_loss 0.079
+epoch  50 | train_acc 1.000 | val_acc 0.979 | val_loss 0.080
+epoch  60 | train_acc 1.000 | val_acc 0.979 | val_loss 0.080
+epoch  70 | train_acc 1.000 | val_acc 0.979 | val_loss 0.081
+epoch  80 | train_acc 1.000 | val_acc 0.979 | val_loss 0.081
+
+=== CORRECTNESS CHECK (single hidden layer, 30 nodes) ===
+Test accuracy : 96.94%
+Test loss     : 0.1091
+Training time : 2.06s
+
+Classification report:
+               precision    recall  f1-score   support
+
+           0       1.00      0.97      0.99        36
+           1       0.91      0.89      0.90        36
+           2       0.97      1.00      0.99        35
+           3       0.97      1.00      0.99        37
+           4       1.00      0.97      0.99        36
+           5       0.97      1.00      0.99        37
+           6       0.97      0.97      0.97        36
+           7       1.00      1.00      1.00        36
+           8       0.91      0.89      0.90        35
+           9       0.97      1.00      0.99        36
+
+    accuracy                           0.97       360
+   macro avg       0.97      0.97      0.97       360
+weighted avg       0.97      0.97      0.97       360
+
+
+Figures written to Output/screenshots/. Part A complete.

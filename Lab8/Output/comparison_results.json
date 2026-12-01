@@ -1,0 +1,24 @@
+{
+  "LSTM": {
+    "model": "LSTM",
+    "params": 353538,
+    "size_MB": 1.41,
+    "train_time_s": 3.79,
+    "infer_ms_per_msg": 0.03,
+    "test_accuracy_pct": 97.94,
+    "precision_spam": 0.9255,
+    "recall_spam": 0.9313,
+    "f1_spam": 0.9283
+  },
+  "Transformer": {
+    "model": "Transformer",
+    "params": 389762,
+    "size_MB": 1.56,
+    "train_time_s": 20.32,
+    "infer_ms_per_msg": 0.107,
+    "test_accuracy_pct": 97.76,
+    "precision_spam": 0.9193,
+    "recall_spam": 0.925,
+    "f1_spam": 0.9221
+  }
+}
